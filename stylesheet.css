@@ -1,0 +1,11 @@
+/* Add your custom extension styling here */
+
+.flux-icon {
+    -st-icon-style: symbolic;
+}
+
+.flux-status-indicator {
+    font-size: 10px;
+    padding-left: 2px;
+    font-weight: bold;
+}

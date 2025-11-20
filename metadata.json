@@ -1,0 +1,14 @@
+{
+  "name": "Nuxbe Sync",
+  "description": "Display Flux ERP work time data in the GNOME top panel with real-time status indicators",
+  "uuid": "nuxbe-sync@slupi.com",
+  "shell-version": [
+    "45",
+    "46",
+    "47",
+    "48",
+    "49"
+  ],
+  "url": "https://github.com/Slupi/nuxbe-sync-gnome",
+  "version": 1
+}

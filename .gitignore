@@ -1,0 +1,13 @@
+# Compiled schemas (will be compiled on installation)
+schemas/gschemas.compiled
+
+# Editor/IDE files
+.vscode/
+.idea/
+*.swp
+*.swo
+*~
+
+# OS files
+.DS_Store
+Thumbs.db
